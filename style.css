@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo{
+    width: 100px;
+}
+.gray{
+    background: #4e614e;
+}
+.orange{
+    color: #ff520e;
+}
+body{
+    background: #3b2a2a;
+}
+.wh{
+    width: 10%wv;
+    height: 2%vh;
+}
+.mr-5{
+    margin-right: 250px;
+}
